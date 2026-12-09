@@ -59,8 +59,8 @@ export const foodymatData = {
     }
   ],
   hero: {
-    subtitle: "Dining · Tapas · Cocktail Lounge · Malindi",
-    title: "Welcome to Fahari Lounge Malindi",
+    subtitle: "Tapas · Grill · Malindi",
+    title: "Fahari Lounge",
     bgImage: "/image/page-title/slide-index-1.jpg",
     riderSub: "Coastal Highlights",
     dishesBadge: "Crafted Fresh Daily",

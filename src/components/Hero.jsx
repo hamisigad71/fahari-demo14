@@ -37,32 +37,32 @@ export default function Hero({ onSearch }) {
 
   return (
     <section 
-      className="relative min-h-[520px] sm:min-h-[640px] lg:min-h-[700px] flex items-center bg-cover bg-[position:65%_center] sm:bg-center bg-no-repeat py-12 sm:py-20 px-4 sm:px-6 lg:px-8"
+      className="relative min-h-[460px] sm:min-h-[600px] lg:min-h-[660px] flex items-end sm:items-center bg-cover bg-[position:65%_center] sm:bg-center bg-no-repeat pt-44 pb-6 sm:py-20 px-4 sm:px-6 lg:px-8"
       style={{ backgroundImage: `url(${hero.bgImage})` }}
     >
-      {/* Clean, Natural Photography Scrim Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/80 sm:bg-gradient-to-r sm:from-black/80 sm:via-black/50 sm:to-transparent" />
+      {/* Bottom-only fade on mobile so the venue photo stays bright and unobstructed */}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent sm:bg-gradient-to-r sm:from-black/75 sm:via-black/40 sm:to-transparent" />
 
       <div className="max-w-7xl mx-auto w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center">
         
         {/* Left Column Content */}
-        <div className="lg:col-span-7 space-y-5 sm:space-y-6">
+        <div className="lg:col-span-7 space-y-3 sm:space-y-5">
           
           {/* Editorial Subtitle with Accent Line */}
-          <div className="inline-flex items-center gap-2.5">
-            <span className="w-6 h-0.5 bg-[#E9004B] rounded-full" />
-            <span className="text-xs sm:text-sm font-bold font-['Quicksand'] uppercase tracking-widest text-white/90">
-              {hero.subtitle || "Easy way to order your food"}
+          <div className="inline-flex items-center gap-2">
+            <span className="w-5 h-0.5 bg-[#E9004B] rounded-full" />
+            <span className="text-[11px] sm:text-sm font-bold font-['Quicksand'] uppercase tracking-widest text-white/90">
+              {hero.subtitle || "Tapas · Grill · Malindi"}
             </span>
           </div>
 
-          {/* Crisp, Authentic Restaurant Heading */}
-          <h1 className="text-[28px] xs:text-4xl sm:text-5xl lg:text-[56px] font-bold font-['Quicksand'] text-white tracking-tight leading-[1.15]">
+          {/* Crisp, Single-Line Restaurant Heading */}
+          <h1 className="text-3xl sm:text-5xl lg:text-[56px] font-bold font-['Quicksand'] text-white tracking-tight leading-[1.1]">
             {hero.title}
           </h1>
 
-          <p className="text-sm sm:text-base text-white/85 max-w-lg font-normal leading-relaxed">
-            Enjoy flame-seared prime steaks, fresh coastal seafood, wood-fired classics, and signature botanical cocktails on Lamu Road, Malindi.
+          <p className="hidden sm:block text-sm sm:text-base text-white/85 max-w-md font-normal leading-relaxed">
+            Flame-seared steaks, coastal seafood &amp; signature cocktails on Lamu Road.
           </p>
 
           {/* Unified Single-Bar Search Form (Clean on Phone & Desktop) */}
@@ -127,7 +127,7 @@ export default function Hero({ onSearch }) {
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search dishes, grills, or cocktails..."
+                  placeholder="Search menu..."
                   className="w-full px-3 py-2.5 text-xs sm:text-sm text-gray-800 bg-transparent focus:outline-none placeholder-gray-400"
                 />
               </div>
@@ -153,26 +153,26 @@ export default function Hero({ onSearch }) {
           </form>
 
           {/* Clean Inline Trust Metrics Strip */}
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs text-white/85">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-0.5 text-xs text-white/85">
             <div className="flex items-center gap-1.5">
               <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
               <span className="font-bold text-white">4.9</span>
-              <span className="text-white/65">(12k+ reviews)</span>
+              <span className="text-white/70">(12k+)</span>
             </div>
             <span className="w-1 h-1 rounded-full bg-white/30" />
             <div className="flex items-center gap-1.5">
               <Clock className="w-3.5 h-3.5 text-[#E9004B]" />
               <span>25–35 min delivery</span>
             </div>
-            <span className="hidden xs:inline-block w-1 h-1 rounded-full bg-white/30" />
-            <div className="hidden xs:flex items-center gap-1.5">
+            <span className="hidden sm:inline-block w-1 h-1 rounded-full bg-white/30" />
+            <div className="hidden sm:flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
               <span>Freshly prepared</span>
             </div>
           </div>
 
-          {/* Venue Highlights */}
-          <div className="pt-3 border-t border-white/15 max-w-lg">
+          {/* Venue Highlights (Desktop/Tablet Only so mobile keeps the photo clear) */}
+          <div className="hidden sm:block pt-3 border-t border-white/15 max-w-lg">
             <div className="flex items-center gap-3 flex-wrap">
               <span className="text-[11px] font-bold font-['Quicksand'] text-white/60 uppercase tracking-wider">
                 {hero.riderSub}:
