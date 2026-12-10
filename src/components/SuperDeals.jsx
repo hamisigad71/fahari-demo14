@@ -24,7 +24,7 @@ export default function SuperDeals({ onAddToCart }) {
         </div>
 
         {/* Deals Cards Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-6">
           {deals.map((item, idx) => (
             <div
               key={item.id}
@@ -32,7 +32,7 @@ export default function SuperDeals({ onAddToCart }) {
               className="bg-white rounded-2xl overflow-hidden foodymat-card flex flex-col group relative shadow-sm hover:shadow-xl"
             >
               {/* HOT DEAL badge */}
-              <div className="absolute top-3 left-3 z-10 bg-[#E9004B] text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest shadow">
+              <div className="absolute top-2 left-2 sm:top-3 sm:left-3 z-10 bg-[#E9004B] text-white text-[9px] sm:text-[10px] font-bold px-2 py-0.5 sm:px-3 sm:py-1 rounded-full uppercase tracking-wider sm:tracking-widest shadow">
                 HOT DEAL
               </div>
 
@@ -46,40 +46,40 @@ export default function SuperDeals({ onAddToCart }) {
               </div>
 
               {/* Card Body */}
-              <div className="p-4 flex-1 flex flex-col justify-between space-y-3">
+              <div className="p-3 sm:p-4 flex-1 flex flex-col justify-between space-y-2 sm:space-y-3">
                 <div>
-                  <div className="text-[11px] text-gray-400 font-semibold uppercase tracking-wider">{item.category}</div>
-                  <h3 className="font-['Quicksand'] font-bold text-base text-[#181818] group-hover:text-[#E9004B] transition-colors line-clamp-1 mt-0.5">
+                  <div className="text-[10px] sm:text-[11px] text-gray-400 font-semibold uppercase tracking-wider">{item.category}</div>
+                  <h3 className="font-['Quicksand'] font-bold text-sm sm:text-base text-[#181818] group-hover:text-[#E9004B] transition-colors line-clamp-1 mt-0.5">
                     {item.title}
                   </h3>
 
                   {/* Star rating row — 5 gold stars */}
-                  <div className="flex items-center gap-0.5 text-amber-400 text-xs mt-1.5">
+                  <div className="flex items-center gap-0.5 text-amber-400 text-[10px] sm:text-xs mt-1 sm:mt-1.5">
                     {[1,2,3,4,5].map(s => (
                       <i key={s} className="fa-solid fa-star"></i>
                     ))}
-                    <span className="text-gray-400 text-[11px] ml-1">({item.rating})</span>
+                    <span className="text-gray-400 text-[10px] sm:text-[11px] ml-1">({item.rating})</span>
                   </div>
                 </div>
 
                 {/* Price + Add button */}
-                <div className="pt-2 flex items-center justify-between gap-2 border-t border-gray-100">
-                  <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-0.5 min-w-0">
-                    <span className="text-base xl:text-lg font-bold font-['Quicksand'] text-[#E9004B] whitespace-nowrap">
+                <div className="pt-2 flex items-center justify-between gap-1.5 sm:gap-2 border-t border-gray-100">
+                  <div className="flex flex-wrap items-baseline gap-x-1 sm:gap-x-1.5 gap-y-0.5 min-w-0">
+                    <span className="text-sm sm:text-base xl:text-lg font-bold font-['Quicksand'] text-[#E9004B] whitespace-nowrap">
                       KSh {item.price.toLocaleString()}
                     </span>
                     {item.oldPrice && (
-                      <span className="text-[11px] text-gray-400 line-through whitespace-nowrap">
+                      <span className="text-[10px] sm:text-[11px] text-gray-400 line-through whitespace-nowrap">
                         KSh {item.oldPrice.toLocaleString()}
                       </span>
                     )}
                   </div>
                   <button
                     onClick={() => onAddToCart(item)}
-                    className="w-9 h-9 flex-shrink-0 rounded-full bg-pink-50 text-[#E9004B] hover:bg-[#E9004B] hover:text-white transition-colors flex items-center justify-center shadow-sm"
+                    className="w-8 h-8 sm:w-9 sm:h-9 flex-shrink-0 rounded-full bg-pink-50 text-[#E9004B] hover:bg-[#E9004B] hover:text-white transition-colors flex items-center justify-center shadow-sm cursor-pointer"
                     title="Add to Cart"
                   >
-                    <i className="fa-solid fa-plus text-sm"></i>
+                    <i className="fa-solid fa-plus text-xs sm:text-sm"></i>
                   </button>
                 </div>
               </div>
