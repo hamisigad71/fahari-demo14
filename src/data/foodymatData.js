@@ -71,12 +71,12 @@ export const foodymatData = {
     ]
   },
   categories: [
-    { name: "Starters", count: 5, image: "/image/item/cat-starters.svg" },
-    { name: "Steaks", count: 5, image: "/image/item/cat-steaks.svg" },
-    { name: "Pasta", count: 5, image: "/image/item/cat-pasta.svg" },
-    { name: "Mains", count: 5, image: "/image/item/cat-mains.svg" },
-    { name: "Seafood", count: 5, image: "/image/item/cat-seafood.svg" },
-    { name: "Desserts", count: 5, image: "/image/item/cat-desserts.svg" },
+    { name: "Starters", count: 5, image: "/image/widget/food-offer-1.jpg", isPhoto: true },
+    { name: "Steaks", count: 5, image: "/image/widget/food-offer-3.jpg", isPhoto: true },
+    { name: "Pasta", count: 5, image: "/image/widget/food-offer-5.jpg", isPhoto: true },
+    { name: "Mains", count: 5, image: "/image/widget/food-offer-7.jpg", isPhoto: true },
+    { name: "Seafood", count: 5, image: "/image/widget/food-offer-9.jpg", isPhoto: true },
+    { name: "Desserts", count: 5, image: "/image/widget/food-offer-10.jpg", isPhoto: true },
     { name: "Cocktails", count: 6, image: "/image/section/testimonial.jpg", isPhoto: true },
     { name: "Burgers", count: 4, image: "/image/section/gallery-1.jpg", isPhoto: true },
     { name: "Lounge", count: 3, image: "/image/section/about.jpg", isPhoto: true }
@@ -143,7 +143,7 @@ export const foodymatData = {
     title: "Garden Grill & Cocktails",
     subtitle: "Malindi Weekend Platter",
     offer: "SAVE UP TO 20%",
-    bgImage: "/image/fahari/fahari-07.jpg",
+    bgImage: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sva84lLJvoBYop5tDnhxxaP5sCN5RLncqY7pPkYJCsnwDW2ssn-n1Vzb6ssW0ugFcx8jU-Nt8pgz1olXbo2FRxwXIJk08Hg4YeoCFrc9oWfLhU5thkd0W6aoqvuY4ZGrgd4e40x_TsESy4=w243-h203-n-k-no-nu",
     shapeImage: "/image/section/gallery-1.jpg"
   },
   newDishes: [
@@ -223,7 +223,7 @@ export const foodymatData = {
   whyChooseUs: {
     title: "Why Guests Choose Fahari Lounge",
     subtitle: "Set opposite Woburn Residence on Lamu Road, Fahari Lounge brings together lush outdoor terrace seating, cozy indoor velvet booths, and scratch-made coastal dining.",
-    image: "/image/fahari/fahari-04.jpg",
+    image: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TQaeRltZ9Da5oNWUQf8S_aKE5f4Z_B-UmXoikxgVhVd0GCyRXSwXO46jepQMqliFRljGVqUtx8DEbImXgJJ1O6BKNyIpEjtiY_SoYbbhf4342Ik2fAINtkQpYXjC4xjjbXR-bnAour4FAJ=s680-w680-h510-rw",
     features: [
       {
         title: "Farm-Fresh Coastal Ingredients",
@@ -252,7 +252,7 @@ export const foodymatData = {
     {
       name: "Terracotta & Emerald Lounge",
       role: "Plush Indoor Velvet Seating",
-      image: "/image/fahari/fahari-07.jpg",
+      image: "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sva84lLJvoBYop5tDnhxxaP5sCN5RLncqY7pPkYJCsnwDW2ssn-n1Vzb6ssW0ugFcx8jU-Nt8pgz1olXbo2FRxwXIJk08Hg4YeoCFrc9oWfLhU5thkd0W6aoqvuY4ZGrgd4e40x_TsESy4=w243-h203-n-k-no-nu",
       socials: { facebook: "#", twitter: "#", pinterest: "#", instagram: "#" }
     },
     {
